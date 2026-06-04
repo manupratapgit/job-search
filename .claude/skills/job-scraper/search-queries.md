@@ -1,76 +1,121 @@
 # Search Queries for Job Scraper
 
-<!-- SETUP: Customize these queries based on your skills, target roles, and location -->
+<!-- Configured for Manu Pratap — Indian market + international roles open to India-based candidates -->
 
 ## Search Sites
 
-Primary (Danish job market):
-- **jobindex.dk** - largest Danish job board
-- **linkedin.com/jobs** - LinkedIn job listings (filter: Denmark / your city)
-- **karriere.dk** - IDA's job board (engineering/science roles)
-- **jobfinder.dk** - another major Danish job board
-- **akademikernes.dk** - academic union job board
+### Indian Job Boards (Primary)
+- **linkedin.com/jobs** — filter: India / Remote / specific city
+- **naukri.com** — largest Indian job board; strong PM coverage
+- **iimjobs.com** — premium board for senior management and product roles
+- **instahyre.com** — curated tech hiring; good for product roles at funded startups
 
-Secondary (company career pages via Google):
-- Direct Google searches with `site:` filters for known target companies
+### International / Remote
+- **linkedin.com/jobs** — filter: Remote + "Open to applicants in India" or target city (Dubai, Singapore, Sydney, etc.)
+- **wellfound.com (AngelList Talent)** — global startup PM roles, many remote
+- **remoteok.com** — remote-only roles globally
+- **greenhouse.io / lever.co** — direct Google searches targeting company career pages
+
+### Company Career Pages (via Google)
+- Use `site:company.com/careers "product manager"` for known targets
+
+---
 
 ## Query Categories
 
-Queries are grouped by priority. Each query should be combined with your location terms (e.g. "Copenhagen", "Sjælland", "Hovedstaden") where the site supports it.
+### Priority 1: Senior PM / AI-First Product Roles
 
-### Priority 1: [YOUR_PRIMARY_ROLE_TYPE]
-
-These match your strongest and most desired career direction.
+Strongest career direction — automation, AI, platform products.
 
 ```
-site:jobindex.dk "[YOUR_PRIMARY_JOB_TITLE]" [YOUR_CITY]
-site:jobindex.dk "[YOUR_KEY_SKILL]" [YOUR_CITY]
-site:linkedin.com/jobs "[YOUR_PRIMARY_JOB_TITLE]" [YOUR_COUNTRY]
+site:linkedin.com/jobs "Senior Product Manager" "AI" India
+site:linkedin.com/jobs "Product Manager" "automation" "B2B" India
+site:naukri.com "Senior Product Manager" "AI" OR "ML" OR "automation" Bengaluru
+site:iimjobs.com "Product Manager" "AI" OR "machine learning" OR "LLM"
+site:linkedin.com/jobs "Product Manager" "LLM" OR "GenAI" Remote
+site:instahyre.com "Product Manager" "AI" Bengaluru
 ```
 
-### Priority 2: [YOUR_DOMAIN_EXPERTISE]
+### Priority 2: E-Commerce / Marketplace Platform PM
 
-These match your domain expertise.
-
-```
-site:jobindex.dk [YOUR_DOMAIN_KEYWORD_1] [YOUR_CITY] OR [YOUR_REGION]
-site:jobindex.dk [YOUR_DOMAIN_KEYWORD_2] [YOUR_COUNTRY]
-site:linkedin.com/jobs [YOUR_DOMAIN_KEYWORD_1] [YOUR_CITY] [YOUR_COUNTRY]
-```
-
-### Priority 3: [YOUR_ADJACENT_ROLE_TYPE]
-
-Adjacent roles you could pivot into.
+Core domain strength — order management, seller platforms, supply chain.
 
 ```
-site:jobindex.dk "[YOUR_ADJACENT_TITLE_1]" [YOUR_KEY_SKILL] [YOUR_CITY]
-site:jobindex.dk "[YOUR_ADJACENT_TITLE_2]" [YOUR_KEY_SKILL] [YOUR_CITY]
+site:naukri.com "Product Manager" "marketplace" OR "e-commerce" Bengaluru
+site:iimjobs.com "Product Manager" "supply chain" OR "procurement" OR "order management"
+site:linkedin.com/jobs "Product Manager" "marketplace" "seller" India
+site:linkedin.com/jobs "Product Manager" "supply chain" "platform" India Remote
+site:naukri.com "Group Product Manager" "e-commerce" OR "marketplace"
 ```
 
-### Priority 4: Broader Technical / Consulting
+### Priority 3: B2B SaaS PM Roles
 
-Wider net for general technical roles.
+Adjacent strength — workflow automation, stakeholder management, platform thinking.
 
 ```
-site:jobindex.dk [YOUR_KEY_SKILL] developer [YOUR_CITY]
-site:linkedin.com/jobs "[YOUR_KEY_SKILL] developer" [YOUR_CITY]
-site:jobindex.dk "technical consultant" [YOUR_DOMAIN] [YOUR_CITY]
+site:naukri.com "Product Manager" "B2B SaaS" Bengaluru
+site:iimjobs.com "Product Manager" "SaaS" "automation"
+site:linkedin.com/jobs "Product Manager" "B2B SaaS" "workflow" India Remote
+site:instahyre.com "Product Manager" "SaaS" Bengaluru
 ```
+
+### Priority 4: International — Dubai / Southeast Asia / Australia / Europe
+
+Open to relocation or remote hire from India.
+
+```
+site:linkedin.com/jobs "Product Manager" "marketplace" OR "e-commerce" Dubai
+site:linkedin.com/jobs "Product Manager" "AI" OR "automation" Singapore
+site:linkedin.com/jobs "Product Manager" "supply chain" Sydney OR Melbourne
+site:linkedin.com/jobs "Senior Product Manager" "B2B" Remote "India"
+site:linkedin.com/jobs "Product Manager" "LLM" OR "AI" Europe Remote
+```
+
+### Priority 5: Broader Net (any PM role, strong compensation signal)
+
+Wider searches for roles that may not appear in targeted queries.
+
+```
+site:naukri.com "Product Manager" "7 years" OR "8 years" Bengaluru
+site:iimjobs.com "Group Product Manager" OR "Senior Product Manager"
+site:linkedin.com/jobs "Product Manager" "platform" "India" Remote
+site:wellfound.com "product manager" "automation" remote
+```
+
+---
 
 ## Location Filter
 
-When evaluating results, verify the job location is within reasonable commute distance from your home. Define acceptable areas:
-- [YOUR_CITY] and surrounding areas
-- [ACCEPTABLE_AREA_1]
-- [ACCEPTABLE_AREA_2]
-- [BORDERLINE_AREA] (borderline - ~X min by transit)
-- [TOO_FAR_AREA] (too far)
+| Tier | Locations |
+|------|-----------|
+| **Ideal** | Bengaluru (onsite/hybrid), fully remote (India-based) |
+| **Acceptable** | Mumbai, Delhi NCR, Hyderabad, Pune (hybrid) |
+| **Open to relocate** | Dubai, Singapore, Sydney, Melbourne, London, Amsterdam |
+| **Remote-international** | Any country if role is remote and open to India-based candidates |
+| **Skip** | Roles requiring immediate onsite presence outside India with no relocation support |
+
+---
 
 ## Date Filter
 
 Only include jobs posted within the last 14 days, or with an application deadline that has not yet passed. If a posting date cannot be determined, include it but flag as "date unknown".
 
+---
+
+## Fit Signal Keywords
+
+When scanning job descriptions, these keywords are strong fit signals for Manu:
+- automation, workflow automation, order management, seller platform, marketplace
+- AI product, ML product, LLM, GenAI, NLP, OCR
+- 0-to-1, platform build, scale, B2B SaaS
+- supply chain, procurement, e-commerce, inventory, WMS/OMS/IMS
+- experimentation, A/B testing, data-driven
+
+---
+
 ## Adapting Queries
 
-If the user specifies a focus area, select queries from the matching category and also generate 2-3 custom queries for that focus. For example:
-- "/scrape [focus_area]" -> relevant category queries + custom focus-specific queries
+If the user specifies a focus area, select queries from the matching priority category and generate 2-3 custom queries for that focus. For example:
+- `/scrape Dubai` → Priority 4 queries for Dubai + custom Dubai-specific searches
+- `/scrape AI` → Priority 1 queries + additional GenAI/LLM-specific searches
+- `/scrape remote` → Priority 4 remote queries + wellfound/remoteok searches

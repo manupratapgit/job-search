@@ -63,17 +63,19 @@ Does this role advance career goals and contain tasks that energize?
 | 0-39 | Dead end or backwards step |
 
 **Career goals:**
-- [TO BE FILLED — ask user during setup follow-up]
+- Senior PM, Group PM, or PM at an AI-first company
+- Open to any PM role with strong compensation and scope
+- Targeting roles in India (Bengaluru), remote globally, or onsite in Dubai / Europe / Southeast Asia / Australia
 
 **Motivation filter:** Evaluate not just whether you *can* do the tasks, but whether the tasks will *energize* you. Consider:
-- Tasks that energize: [TO BE FILLED — ask user during setup follow-up]
-- Tasks that drain: [TO BE FILLED — ask user during setup follow-up]
-- Non-task factors: leadership style, department culture, company values, degree of autonomy
+- Tasks that energize: 0-to-1 platform builds, 1-to-10 scaling, AI/automation product work, measurable operational impact
+- Tasks that drain: pure maintenance work, heavy process bureaucracy, roles with no engineering depth
+- Non-task factors: engineering respect for product ownership, autonomy, experimentation culture
 
 **Life situation alignment:** Consider personal constraints:
-- **Security**: Currently employed; not in urgent job-search mode
-- **Flexibility**: Based in Bengaluru; open to hybrid/remote
-- **Professional development**: [TO BE FILLED — ask user during setup follow-up]
+- **Security**: Currently employed at Birla Pivot; not in urgent job-search mode — can be selective
+- **Flexibility**: Based in Bengaluru; open to hybrid/remote; willing to relocate for the right role (Dubai, Europe, Southeast Asia, Australia)
+- **Professional development**: Wants to grow into senior or group PM scope; interested in AI-first product environments
 
 ### 6. Salary Benchmark (Optional)
 

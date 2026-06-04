@@ -66,13 +66,25 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 - **Thrives in:** Complex B2B/operational products, cross-functional ownership, experimentation-friendly environments
 
 ### What Excites You
-- [TO BE FILLED — run `/setup --section goals`]
+- 0-to-1 platform builds and 1-to-10 scaling challenges
+- AI/automation products — turning complex manual workflows into intelligent systems
+- Roles where the product has direct, measurable operational impact
+- Cross-functional ownership with real engineering depth
 
 ### Target Sectors
-- [TO BE FILLED — run `/setup --section goals`]
+- AI-first companies (any domain)
+- E-commerce and marketplace platforms (India and global)
+- B2B SaaS companies
+- Supply chain, procurement, and logistics tech
+- Open to all sectors if compensation and role scope are strong
+
+### Target Locations
+- Bengaluru (onsite/hybrid preferred)
+- Remote from India (open to global remote roles)
+- Onsite relocation: Dubai, Europe, Southeast Asia, Australia — open if the role warrants it
 
 ### Deal-breakers
-- [TO BE FILLED — run `/setup --section goals`]
+- None hard — open to all roles if compensation and scope are compelling
 
 ## Repo Structure
 - `cv/` - LaTeX CV variants (moderncv template, banking style)
