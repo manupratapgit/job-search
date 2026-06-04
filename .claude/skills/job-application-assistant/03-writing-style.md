@@ -104,3 +104,11 @@ The cover letter is **not a CV repetition**. It should be forward-looking:
 - Default to the language of the job posting
 - Cover letters in the posting's language should feel natural, not translated
 - Slightly warmer, more personal tone may be acceptable in some languages
+
+## Patterns Observed in Past Applications
+
+*[Extracted from Manu_Cover Letter.pdf — 1 sample, treat as tendency not a rule]*
+
+- **Inline bolded metrics:** Key numbers are bolded within prose paragraphs (e.g. "increased adoption **from 7% to 47%**") rather than isolated in bullets. Effective for readability; keep this pattern.
+- **Chronological career narrative:** Body structured as current role → previous role → earlier role, each in its own paragraph. Works well for showing progression; avoid when the most relevant experience is not the most recent.
+- **Warm closing:** Uses "Warm regards" — slightly more personal than "Kind regards". Consistent with the warm-but-direct tone guideline.

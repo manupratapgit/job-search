@@ -105,12 +105,14 @@ Write 5-7 lines that function as an "elevator pitch": a concise, compelling intr
 
 **Create 2-3 profile statement templates for your main role types:**
 
-<!-- SETUP: These are populated based on your background -->
-**For [YOUR_PRIMARY_ROLE_TYPE] roles:**
-> [YOUR_PROFILE_STATEMENT_TEMPLATE_1]
+**For Automation / Platform PM roles (B2B, supply chain, marketplace):**
+> Product Manager with 7 years of experience building automation-led platforms that scale operations and drive measurable business outcomes. Specialize in complex B2B products — from workflow automation and AI-driven processes to 0-to-1 platform builds across order management, seller platforms, and supply chain systems. Consistent track record of shipping products that eliminate manual effort at scale, grow GMV, and improve operational efficiency across cross-functional teams.
 
-**For [YOUR_SECONDARY_ROLE_TYPE] roles:**
-> [YOUR_PROFILE_STATEMENT_TEMPLATE_2]
+**For AI / ML Product roles:**
+> Product Manager with 7+ years of experience building data-driven automation products at the intersection of AI, operations, and platform engineering. Delivered NLP/OCR-based document workflows, ML-driven risk engines, and LLM-powered automation systems in production environments. Track record of turning complex operational problems into scalable, intelligent products — with measurable impact on efficiency, adoption, and revenue.
+
+**For Consumer / Growth PM roles:**
+> Product Manager with 7+ years of experience across B2B platform products and consumer-facing journeys — spanning e-commerce, supply chain, and consumer app platforms. Strong background in experimentation, A/B testing, and data-driven decisioning. Experienced building chatbot, IVR, and mobile app features that improved user acquisition and engagement at scale.
 
 ### Core Competencies / Skills Section (Best Practice)
 Reorder and emphasize based on the role. Use bold category labels.

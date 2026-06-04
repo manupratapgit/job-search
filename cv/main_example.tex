@@ -1,8 +1,7 @@
-%% Example CV - [YOUR_NAME]
+%% Master CV — Manu Pratap
 %% Comprehensive overview of all competencies, experience, and achievements.
 %% Use as a master reference when tailoring role-specific CVs.
 %%
-%% SETUP: Run /setup to populate this with your actual information.
 %% Compile with: lualatex main_example.tex
 %% (pdflatex often fails on modern MiKTeX with fontawesome5 font-expansion errors.)
 
@@ -11,8 +10,7 @@
 \moderncvcolor{blue}
 
 % Force both first and last name AND section headings to render in moderncv
-% blue (color1). Default banking on lualatex+MiKTeX leaves these black, which
-% looks inconsistent with the rest of the blue accent scheme.
+% blue (color1). Default banking on lualatex+MiKTeX leaves these black.
 \renewcommand*{\firstnamestyle}[1]{{\fontsize{34}{36}\bfseries\upshape\color{color1}#1}}
 \renewcommand*{\lastnamestyle}[1]{{\fontsize{34}{36}\bfseries\upshape\color{color1}#1}}
 \renewcommand*{\sectionstyle}[1]{{\sectionfont\color{color1}#1}}
@@ -24,21 +22,21 @@
     linkcolor=blue,
     filecolor=magenta,
     urlcolor=blue,
-    pdftitle={[YOUR_NAME] - CV},
+    pdftitle={Manu Pratap - CV},
     pdfpagemode=FullScreen,
 }
-\usepackage[scale=0.80]{geometry}
+\usepackage[scale=0.77]{geometry}
 \usepackage{import}
+\usepackage{needspace}
 
-% personal data
-\name{[First]}{[Last]}
-\address{[Your Address, City, Country]}{}{}
-\phone[mobile]{[+XX XXXXXXXXXX]}
-\email{[your.email@example.com]}
-\extrainfo{\href{[https://linkedin.com/in/your-profile]}{LinkedIn}, \href{[https://github.com/your-username]}{GitHub}}
+% Personal data
+\name{Manu}{Pratap}
+\address{Bengaluru, Karnataka, India}{}{}
+\phone[mobile]{+91 9917322444}
+\email{manupratap.knit@gmail.com}
+\extrainfo{\href{https://www.linkedin.com/in/manu-pratap}{LinkedIn}}
 
 \begin{document}
-
 \makecvtitle
 
 % ============================================================
@@ -46,7 +44,7 @@
 % ============================================================
 
 \vspace{6pt}
-\small{[Write a 3-5 line profile statement tailored to the role you're applying for. Focus on what makes you uniquely qualified. Example: "Data scientist with a PhD in [field] and X years of industry experience. Combines deep domain expertise in [domain] with strong applied machine learning and Python development skills. Experienced in developing end-to-end ML pipelines, from data ingestion to stakeholder-facing dashboards."]}
+\small{Product Manager with 7 years of experience building automation-led platforms that scale operations and drive measurable business outcomes. Specialize in complex B2B products — from workflow automation and AI-driven processes to 0-to-1 platform builds across order management, seller platforms, and supply chain systems. Consistent track record of shipping products that eliminate manual effort at scale, grow GMV, and improve operational efficiency across cross-functional teams.}
 
 % ============================================================
 %     CORE COMPETENCIES
@@ -56,15 +54,13 @@
 \vspace{1pt}
 \begin{itemize}
 
-\item \textbf{[Skill Category 1]}: [Specific skills, frameworks, tools. Be concrete.]
+\item \textbf{Product Strategy \& Execution}: Product Strategy, PRDs, Roadmaps, User Research, Experimentation, A/B Testing, Stakeholder Management
 
-\item \textbf{[Skill Category 2]}: [Specific skills, frameworks, tools.]
+\item \textbf{AI / Automation}: LLM workflows, Agentic Automation, GenAI API Extensions, No-code AI tools, NLP, OCR, Operational ML use-cases, Chatbots
 
-\item \textbf{[Skill Category 3]}: [Specific skills, frameworks, tools.]
+\item \textbf{Data \& Analytics}: SQL, Analytics-driven decisioning, Excel (Advanced), Power BI, Workflow automation
 
-\item \textbf{[Skill Category 4]}: [Domain expertise, methods, approaches.]
-
-\item \textbf{[Skill Category 5]}: [Tools, platforms, software.]
+\item \textbf{Domain Expertise}: Supply Chain, Procurement, B2B SaaS, E-commerce, Warehouse systems (IMS/WMS/OMS), Fintech, Consumer Apps
 
 \end{itemize}
 
@@ -76,32 +72,59 @@
 \vspace{3pt}
 \begin{itemize}
 
-% --- Most Recent Role ---
-\item{\cventry{[YYYY--Present]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+\needspace{5\baselineskip}
+\item{\cventry{Apr 2025--Present}{Product Manager -- Post Order}{Birla Pivot}{Bengaluru}{}{\vspace{1pt}
+\textit{Leading post-order platform initiatives across procurement and Seller Portal, with focus on automation and seller self-serviceability}
 \begin{itemize}
-    \item [Achievement or responsibility 1 - be specific, use numbers where possible]
-    \item [Achievement or responsibility 2]
-    \item [Achievement or responsibility 3]
-    \item [Achievement or responsibility 4]
+    \item Designed intelligent POD collection journeys across WhatsApp/email using NLP-based email response parsing, increasing adoption from \textbf{7\% to 47\%} and saving \textbf{260+ CX man-hours}
+    \item Shipped ML-driven invoice and order documents ingestion and matching feature leveraging OCR and confidence-based line-item mapping; processing \textbf{200+ invoices/day} and reducing manual reconciliation effort by \textbf{50\%+}
+    \item Launched Seller Managed Inventory \& Price Upload module with batch-level traceability and real-time visibility across RFQ and order workflows driving \textbf{INR 1Cr+ monthly GMV} across 1,100+ SKUs within 2 months
+    \item Launched AI-driven seller due diligence engine flagging high-risk sellers across 9 risk categories, identifying \textbf{\textasciitilde15\% of newly onboarded sellers} per month
+    \item Owned and delivered end-to-end Inventory Management System (IMS) covering inward, outward, GRN, bin movements and real-time sync; enabling \textbf{20L/month in revenue} from warehouse operations
+    \item Built import order platform for offshore sourcing and fulfillment facilitating \textbf{USD 1M+ GMV} in 6 months
 \end{itemize}}}
 
 \vspace{3pt}
 
-% --- Previous Role ---
-\item{\cventry{[YYYY--YYYY]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+\needspace{5\baselineskip}
+\item{\cventry{Apr 2022--Apr 2025}{Product Manager -- Vendor Management \& Order Management}{Moglix}{}{}{\vspace{1pt}
+\textit{Owned supply and seller platforms and engineered order management automation. Promoted from Associate PM within tenure.}
 \begin{itemize}
-    \item [Achievement or responsibility 1]
-    \item [Achievement or responsibility 2]
-    \item [Achievement or responsibility 3]
+    \item Scaled order creation automation from \textbf{22\% to 70\%} by building rule engines for supplier selection, pricing, and delivery dates, eliminating \textbf{1,600+ manual hours/month}
+    \item Introduced the first-ever ``One-Touch Supplier Order Release'' at Moglix, reducing order release TAT from \textbf{8 minutes to under 1 minute}, saving 200+ man-hours/month; zero issues since release
+    \item Launched Open Purchase Order (Open PO) functionality for a strategic customer, saving 40 man-hours and \textbf{doubling GMV to INR 6 Cr/month}
+    \item Rolled out Late Delivery Charge Automation generating \textbf{INR 1Cr+ in additional revenue} over 12 months
+    \item Created supplier risk profiling engine using analytical scoring (behaviour, GST history, OTIF) to improve supplier recommendations and \textbf{increase OTIF by 15\%}
+    \item Designed and implemented multi-channel communication system across Email, WhatsApp, SMS, and Push; drove \textbf{55\% increase in user adoption}
 \end{itemize}}}
 
 \vspace{3pt}
 
-% --- Earlier Role ---
-\item{\cventry{[YYYY--YYYY]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+\needspace{5\baselineskip}
+\item{\cventry{Dec 2021--Apr 2022}{Associate Product Manager -- Consumer Products (B2C)}{Pristyn Care}{}{}{\vspace{1pt}
 \begin{itemize}
-    \item [Achievement or responsibility 1]
-    \item [Achievement or responsibility 2]
+    \item Conceptualized and launched features to increase user acquisition and UGC; app rating moved from \textbf{3.4 to 4.4}, cumulative ratings \textbf{4X in 3 months}
+    \item Deployed website chatbot and central IVR, driving \textbf{65\% increase in lead conversion}
+    \item Built CoWIN Vaccination Slot and Rt-PCR booking module; reached \textbf{2X growth in daily installs} and \textbf{100\% increase in DAU MoM}
+\end{itemize}}}
+
+\vspace{3pt}
+
+\needspace{5\baselineskip}
+\item{\cventry{Nov 2020--Dec 2021}{Manager -- Business Analytics}{LeasePlan India}{Gurugram}{}{\vspace{1pt}
+\begin{itemize}
+    \item Built process-automation tools consolidating payment \& collection operations, saving \textbf{150+ man-hours/month}
+    \item Optimized used car sales forecasting using data-driven techniques; cash flow variance \textbf{less than 5\%} from forecasted values
+\end{itemize}}}
+
+\vspace{3pt}
+
+\needspace{5\baselineskip}
+\item{\cventry{Mar 2019--Nov 2020}{Manager -- Digital Lending Product}{Capital Trust Limited}{New Delhi}{}{\vspace{1pt}
+\begin{itemize}
+    \item Shipped product dashboard for MBL (Micro Business Loans) after user journey study; improved arrears collections by \textbf{20\%}
+    \item Led digitization of repayment via ECS mandate; reduced cheques from \textbf{18k to less than 900 in 3 months}
+    \item Digitized foreclosure process; reduced TAT from \textbf{15 days to \textless{}=1 day}
 \end{itemize}}}
 
 \end{itemize}
@@ -114,46 +137,38 @@
 \vspace{1pt}
 \begin{itemize}
 
-\item{\cventry{[YYYY--YYYY]}{[Degree] in [Field]}{[Institution]}{[City, Country]}{}{\vspace{1pt}
-Thesis: ``[Thesis Title].'' [Brief description of research focus.]
+\needspace{5\baselineskip}
+\item{\cventry{2017--2019}{Master of Business Administration (MBA)}{Indian Institute of Management Kashipur}{Kashipur, India}{}{\vspace{1pt}
+Marketing, Analytics, Strategy
 }}
 
 \vspace{3pt}
 
-\item{\cventry{[YYYY--YYYY]}{[Degree] in [Field]}{[Institution]}{[City, Country]}{}{\vspace{1pt}
-[Brief description or key topics.]
+\item{\cventry{2012--2016}{Bachelor of Technology -- Mechanical Engineering}{Kamla Nehru Institute of Technology Sultanpur (AKTU)}{Sultanpur, India}{}{\vspace{1pt}
 }}
 
 \end{itemize}
 
 % ============================================================
-%     LANGUAGES
+%     CERTIFICATIONS
 % ============================================================
 
-\section{Languages}
+\section{Certifications}
 \vspace{1pt}
 \begin{itemize}
-\item [Language 1] (native), [Language 2] (fluent), [Language 3] (intermediate).
+\item AI Product Management -- LinkedIn Learning (Jun 2025); Agile Project Management \& Delivery -- Udemy (Apr 2020); Power BI Essential Training -- LinkedIn Learning
 \end{itemize}
 
 % ============================================================
-%     PUBLICATIONS (optional)
-% ============================================================
-
-\section{Publications}
-\vspace{1pt}
-\begin{itemize}
-\item [Author(s)] ([Year]). [Title]. [Journal/Conference]. \href{[DOI_URL]}{DOI link}
-\end{itemize}
-
-% ============================================================
-%     HONORS AND AWARDS (optional)
+%     HONORS AND AWARDS
 % ============================================================
 
 \section{Honors and Awards}
 \vspace{1pt}
 \begin{itemize}
-\item{\textbf{[Award Name]} -- [Event/Organization] ([Year]).}
+\item{\textbf{First Runner-up} -- AI Hackathon (2026)}
+\item{\textbf{Supplier Gamification Project} -- Tech Hackathon, Moglix (Mar 2023)}
+\item{\textbf{Second Runner-up} -- Concatenate, Techkriti'15, IIT Kanpur}
 \end{itemize}
 
 % ============================================================

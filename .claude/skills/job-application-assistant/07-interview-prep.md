@@ -1,56 +1,89 @@
 # Interview Preparation Guide
 
-<!-- SETUP: STAR examples are personalized by running /setup based on your actual experience -->
-
 ## STAR Format
 
 Structure answers as: **Situation** (context), **Task** (your responsibility), **Action** (what you did), **Result** (outcome).
 
 Keep answers to 1-2 minutes. Be specific. End with what you learned or would do differently.
 
-## Ready-Made STAR Examples
+## STAR Candidates (Complete Manually)
 
-<!-- These are populated by /setup from your actual experience. Below are templates showing the format. -->
+### POD Collection Journey — NLP/ML Automation
+**Source:** CV / LinkedIn — Birla Pivot
+**What happened:** Redesigned proof-of-delivery collection across WhatsApp and email using NLP-based email response parsing, taking adoption from 7% to 47% and saving 260+ CX man-hours
+**Why it matters:** Answers "Tell me about a time you improved a user journey", "AI/ML product impact", "How do you drive adoption?"
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result:
 
-### 1. [PROJECT_NAME] ([SKILL_DEMONSTRATED])
-**S:** [CONTEXT - what was happening, what was the problem]
-**T:** [YOUR RESPONSIBILITY - what you specifically needed to do]
-**A:** [WHAT YOU DID - specific actions, tools, methods]
-**R:** [OUTCOME - measurable results, adoption, impact]
-**Use for:** "[QUESTION_TYPE_1]", "[QUESTION_TYPE_2]"
+---
 
-### 2. [PROJECT_NAME] ([SKILL_DEMONSTRATED])
-**S:** [CONTEXT]
-**T:** [YOUR RESPONSIBILITY]
-**A:** [WHAT YOU DID]
-**R:** [OUTCOME]
-**Use for:** "[QUESTION_TYPE_1]", "[QUESTION_TYPE_2]"
+### Order Creation Automation 22%→70% — Moglix
+**Source:** CV / LinkedIn — Moglix
+**What happened:** Built rule engines for supplier selection, pricing, and delivery dates that scaled order automation from 22% to 70%, eliminating 1,600+ manual hours/month
+**Why it matters:** Answers "Biggest operational impact", "How do you work with engineering to ship at scale?", "Automation/efficiency story"
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result:
 
-### 3. [PROJECT_NAME] ([SKILL_DEMONSTRATED])
-**S:** [CONTEXT]
-**T:** [YOUR RESPONSIBILITY]
-**A:** [WHAT YOU DID]
-**R:** [OUTCOME]
-**Use for:** "[QUESTION_TYPE_1]", "[QUESTION_TYPE_2]"
+---
 
-<!-- Add more STAR examples as needed. Aim for 4-6 covering different competencies. -->
+### One-Touch Supplier Order Release — Moglix
+**Source:** CV — Moglix
+**What happened:** Introduced a first-ever feature at Moglix that reduced order release TAT from 8 minutes to under 1 minute; flawless deployment with zero issues reported since launch
+**Why it matters:** Answers "Tell me about a 0-to-1 feature", "How do you ensure quality at launch?", "Stakeholder buy-in story"
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result:
+
+---
+
+### App Rating 3.4→4.4 — Pristyn Care
+**Source:** CV — Pristyn Care
+**What happened:** Launched UGC and user acquisition features on Pristyn Care App that moved app rating from 3.4 to 4.4, with cumulative ratings growing 4X in 3 months
+**Why it matters:** Answers "Consumer product experience", "How do you build for end users?", "Growth/engagement story"
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result:
+
+---
+
+### Digital Repayment Migration — Capital Trust
+**Source:** CV — Capital Trust Limited
+**What happened:** Led digitization of repayment from cash to digital (ECS mandate), reducing cheques from 18k to less than 900 in 3 months; also reduced foreclosure TAT from 15 days to ≤1 day
+**Why it matters:** Answers "Change management / driving adoption of a new process", "Fintech/lending product experience", "How do you handle regulatory/compliance-sensitive products?"
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result:
+
+---
 
 ## Common Tough Questions
 
 ### "Why did you leave [previous company]?"
-> [PREPARE YOUR ANSWER - be honest, forward-looking, no negativity about former employer]
+> [Prepare your answer — be honest, forward-looking, no negativity about former employer]
 
 ### "You don't have [specific skill/experience]."
-> [PREPARE YOUR ANSWER - acknowledge the gap, bridge to adjacent experience, show willingness to learn]
+> [Prepare your answer — acknowledge the gap, bridge to adjacent experience, show willingness to learn]
 
 ### "Where do you see yourself in 5 years?"
-> [PREPARE YOUR ANSWER - show ambition aligned with the role's growth path]
+> [Prepare your answer — show ambition aligned with the role's growth path]
 
 ### "What's your biggest weakness?"
-> [PREPARE YOUR ANSWER - genuine weakness with concrete mitigation strategy]
+> [Prepare your answer — genuine weakness with concrete mitigation strategy]
 
 ### "Why this company specifically?"
-> Customize per company. Must reference: specific projects, company values, market position, or team structure. Never give a generic answer.
+> Customize per company. Must reference: specific products, company mission, market position, or team structure. Never give a generic answer.
 
 ## Questions You Should Ask Interviewers
 
